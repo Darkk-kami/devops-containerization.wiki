@@ -1,7 +1,9 @@
+#Overview
 Docker Swarm is a container orchestration solution for deploying and scaling applications across numerous servers. Docker Swarm was chosen for this Full-Stack FastAPI and React Template project to make it easier to deploy frontend and backend components, as well as PostgreSQL database services, into a highly available, scalable environment.
 
 Docker Swarm offers a lightweight orchestration solution that is simple to set up and operate, making it ideal for demo apps and smaller environments. Here are some of the primary advantages Docker Swarm provides to this project:
 
+Why
 **Simplified Scaling:** Docker Swarm makes it easy to scale services by defining the number of replicas for components such as the FastAPI backend or the React frontend, which aids in load management and application performance.
 
 
